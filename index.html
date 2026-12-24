@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0b1026" />
+    <title>Slinging Script Kiddies • Defense was never this offensive.</title>
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  </head>
+  <body>
+    <main id="home">
+      <canvas id="city" aria-hidden="true"></canvas>
+      <div id="bits" aria-hidden="true"></div>
+      <div class="hero">
+        <img
+          src="./dave.svg"
+          alt="Dave launching in a turbocharged office chair with his coffee"
+          draggable="false"
+        />
+      </div>
+      <section class="menu">
+        <h1>
+          <img src="./logo.svg" alt="Slinging Script Kiddies" draggable="false" /><svg class="zaps" viewBox="0 0 784 402">
+            <path
+              d="M64 194l-27 20 24 4-25 21 33 13 9 22M719 123l21 6-9 14 27 20-18 0-17 16M310 363l-33 1-7 5-48 2-12 12-28-3M334 37l61-8 9-10 48 6 23-14"
+            />
+          </svg>
+        </h1>
+        <div id="tag">Defense was never this offensive.</div>
+        <button class="action play" data-go="play"><i data-icon="play"></i>PLAY</button>
+        <nav class="shortcuts" aria-label="Game menu">
+          <button data-go="map"><i data-icon="map"></i>LEVELS</button
+          ><button data-go="crew"><i data-icon="crew"></i>CREW</button
+          ><button data-go="badges"><i data-icon="trophy"></i>AWARDS</button
+          ><button data-go="visit"><i data-icon="duck"></i>VISIT DR. QUACK</button>
+        </nav>
+      </section>
+      <div id="total"><i data-icon="star"></i><strong>0</strong><span>/ 105</span></div>
+      <div class="tools">
+              <button class="chip" data-go="more">MORE</button>
+        <button class="round" data-go="mute" aria-label="Mute"><i data-icon="sound"></i></button
+        ><button class="round" data-go="settings" aria-label="Settings"><i data-icon="gear"></i></button>
+      </div>
+    </main>
+    <section id="game" hidden>
+      <canvas
+        id="field"
+        aria-label="Drag back to launch. Arrow keys aim, Enter fires, Space uses ability."
+      ></canvas>
+      <div id="hud"></div>
+    </section>
+    <div id="overlay" hidden></div>
+    <div id="toast" role="status"></div>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

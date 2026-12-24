@@ -1,0 +1,149 @@
+.tools .chip {
+  font-size: clamp(14px, 2.2vmin, 22px);
+  min-height: 44px;
+  padding: 0 12px;
+}
+.mode-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  width: 100%;
+  padding: 6px;
+}
+.mode-grid button {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  white-space: normal;
+  min-height: 54px;
+  height: auto;
+  padding: 12px;
+  overflow-wrap: anywhere;
+}
+.mode-grid small {
+  display: block;
+  font:
+    500 15px/1.35 Rubik,
+    sans-serif;
+  margin-top: 6px;
+}
+#challenge-level {
+  max-width: 75vw;
+  padding: 10px;
+  border-radius: 10px;
+  font: inherit;
+}
+.stats,
+.saves {
+  width: 100%;
+}
+.stats dl {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  text-align: left;
+  gap: 8px;
+}
+.stats dd {
+  color: var(--gold);
+  text-align: right;
+}
+.saves p {
+  margin-bottom: 20px;
+}
+.choices {
+  flex-wrap: wrap;
+}
+.comic-controls {
+  position: absolute;
+  bottom: 2vh;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+.comic-controls .chip {
+  font-size: clamp(14px, 2.6vmin, 20px);
+  position: static;
+}
+#overlay[data-page='intro'] .comic {
+  margin-bottom: 9vh;
+}
+.comic article.current {
+  border-color: var(--gold);
+}
+#run-label {
+  position: absolute;
+  top: 16%;
+  left: 50%;
+  transform: translateX(-50%);
+  font: clamp(14px, 2.5vmin, 24px) var(--display);
+  color: var(--gold);
+  background: #101533ed;
+  border-radius: 10px;
+  padding: 5px 10px;
+  text-align: center;
+}
+#run-label:empty {
+  display: none;
+}
+#save-warning {
+  position: absolute;
+  bottom: 2%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #151037;
+  color: white;
+  padding: 8px;
+  border-radius: 10px;
+  z-index: 4;
+}
+#hud.playback #aim-tools,
+#hud.playback #special {
+  display: none !important;
+}
+#challenge-error {
+  color: var(--gold);
+  margin: 0;
+}
+#challenge-error:empty {
+  display: none;
+}
+@media (pointer: coarse) {
+  .panel .round,
+  #hud .round,
+  .tools .round,
+  .chip {
+    min-width: 44px;
+    min-height: 44px;
+  }
+}
+button:focus-visible,
+select:focus-visible,
+input:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+@media (max-width: 540px) {
+  .mode-grid {
+    grid-template-columns: 1fr;
+  }
+  .comic-controls .chip {
+    padding: 9px;
+  }
+  .tools {
+    gap: 5px;
+  }
+  .tools .chip {
+    padding: 0 6px;
+  }
+  #total {
+    font-size: 18px;
+  }
+}
+@media (orientation: portrait) {
+  #overlay[data-page='intro'] .comic {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .comic article {
+    min-height: 23vh;
+  }
+}

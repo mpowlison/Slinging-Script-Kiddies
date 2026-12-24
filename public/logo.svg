@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 784 402" fill-rule="evenodd" stroke-linejoin="round" stroke-linecap="round">
+<title>Slinging Script Kiddies</title>
+<defs>
+ <linearGradient id="a" x2=".05" y2="1"><stop stop-color="#fff88a"/><stop offset=".2" stop-color="#ffcf30"/><stop offset=".52" stop-color="#ff9514"/><stop offset=".53" stop-color="#ff7c0c"/><stop offset="1" stop-color="#ff3e20"/></linearGradient>
+ <linearGradient id="b" x2=".04" y2="1"><stop stop-color="#edff79"/><stop offset=".36" stop-color="#bbff14"/><stop offset=".51" stop-color="#86fa1a"/><stop offset=".52" stop-color="#63ee10"/><stop offset="1" stop-color="#00e7ae"/></linearGradient>
+ <linearGradient id="c" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#7affff"/><stop offset=".51" stop-color="#32ecff"/><stop offset="1" stop-color="#328aff"/></linearGradient>
+ <path id="S" d="M5 124L0 90H66V78L18 74L0 58V15L17 0H102L105 33H42V45L91 48L108 62V108L90 125Z"/>
+ <path id="L" d="M0 0H42V89H93L90 125H2Z"/>
+ <path id="I" d="M0 2L44 0L42 125H2Z"/>
+ <path id="N" d="M0 125L2 0L43 1L75 58L73 0L114 3L112 126L70 124L40 68L42 125Z"/>
+ <path id="G" d="M11 120L0 104V22L19 4L87 0L107 11L103 38L42 36L40 88H68V77H53V51H110L109 106L96 121L37 125L29 117L32 124Z"/>
+ <path id="C" d="M20 124L0 103V20L21 0H100L103 37H43V88H104L100 124Z"/>
+ <path id="R" d="M2 125L0 1L87 0L108 19V63L92 79L116 122L68 125L50 83H43L44 124ZM42 54H67V32H42Z"/>
+ <path id="P" d="M2 125L0 0H88L108 19V72L90 90H42V124ZM42 56H67V32H42Z"/>
+ <path id="T" d="M0 0H110L108 36H76L75 125H34V36H2Z"/>
+ <path id="K" d="M0 125V0H42V45L69 0H114L77 59L116 124H68L42 78V125Z"/>
+ <path id="D" d="M4 125L0 0L89 1L113 23L112 100L90 124ZM44 90H63L70 83V43L62 35H43Z"/>
+ <path id="E" d="M2 122L0 3L98 0L95 34H41V47H85V76H41V90H98L97 125H26L15 116L18 124Z"/>
+ <g id="slinging" transform="scale(.76 1)">
+  <use xlink:href="#S"/><use xlink:href="#L" x="118"/><use xlink:href="#I" x="221"/><use xlink:href="#N" x="275"/>
+  <use xlink:href="#G" x="399"/><use xlink:href="#I" x="519"/><use xlink:href="#N" x="573"/><use xlink:href="#G" x="697"/>
+ </g>
+ <g id="script" transform="translate(21 0) scale(.89 1)">
+  <use xlink:href="#S"/><use xlink:href="#C" x="118"/><use xlink:href="#R" x="232"/>
+  <use xlink:href="#I" x="358"/><use xlink:href="#P" x="412"/><use xlink:href="#T" x="530"/>
+ </g>
+ <g id="kiddies" transform="translate(-8 0) scale(.9 1)">
+  <use xlink:href="#K"/><use xlink:href="#I" x="126"/><use xlink:href="#D" x="180"/><use xlink:href="#D" x="303"/>
+  <use xlink:href="#I" x="426"/><use xlink:href="#E" x="480"/><use xlink:href="#S" x="588"/>
+ </g>
+ <path id="flash" d="M0 3L61 17L44 24L75 54L17 35L34 30Z"/>
+</defs>
+<g transform="translate(91 70) rotate(-5) skewX(-6) scale(1 .755)">
+ <g stroke="#0a102b" stroke-width="32" fill="#0a102b">
+  <use xlink:href="#slinging"/><use xlink:href="#script" y="140"/><use xlink:href="#kiddies" y="280"/><use xlink:href="#kiddies" y="296"/>
+ </g>
+ <use xlink:href="#slinging" y="10" stroke="#9a1d39" stroke-width="10" fill="#e4361a"/>
+ <use xlink:href="#slinging" stroke="#ffef8a" stroke-width="3.5" fill="url(#a)"/>
+ <use xlink:href="#script" y="150" stroke="#174491" stroke-width="10" fill="#126dc4"/>
+ <use xlink:href="#script" y="140" stroke="#dbffff" stroke-width="3.5" fill="url(#c)"/>
+ <use xlink:href="#kiddies" y="292" stroke="#036289" stroke-width="10" fill="#00aeb6"/>
+ <use xlink:href="#kiddies" y="280" stroke="#c5ff70" stroke-width="3.5" fill="url(#b)"/>
+</g>
+<g fill="#ffdd27" stroke="#421933" stroke-width="5"><use xlink:href="#flash" transform="translate(26 63) rotate(15)"/><use xlink:href="#flash" transform="translate(782 36) scale(-1 1) rotate(-15)"/></g>
+<g fill="#76ffff"><use xlink:href="#flash" transform="translate(779 277) scale(-.94 -.94) rotate(-3)"/><use xlink:href="#flash" transform="translate(0 327) scale(.86 -.86)"/></g>
+<path d="M74 66L65 28L87 61ZM714 88L767 76L733 95Z" fill="#ff7a16"/><path d="M731 280L746 315L710 287ZM63 335L29 352L44 329Z" fill="#00e8ff"/>
+</svg>

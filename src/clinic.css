@@ -1,0 +1,45 @@
+.shortcuts button[data-go='visit'] { width: 8.2em; color: var(--gold) }
+#clinic-mode { font: inherit; padding: .45em .75em; max-width: 100%; border-radius: .6em }
+.panel.clinic {
+  width: min(890px, 94vw);
+  background: radial-gradient(ellipse at 0 52%, #67369a, transparent 52%), linear-gradient(145deg, #2a326e, #141436);
+}
+.clinic header h2 { font-size: clamp(24px, 4.6vmin, 48px) }
+.clinic header .chip { font-size: .85em; min-height: 44px }
+.office, .answers, .bill { display: flex; align-items: center; width: 100%; gap: 1em }
+.office { text-align: left }
+.doctor {
+  width: 37%; height: auto;
+  filter: drop-shadow(0 0 22px #ff78cb44);
+}
+.quack-head { transform-origin: 50% 52%; animation: nod 3.3s ease-in-out infinite }
+@keyframes nod { 50% { transform: translateY(4px) rotate(-4deg) } }
+.case { flex: 1 }
+.clinic .chart-note { margin-top: 1em; font-size: .86em; color: #ffe399; font-style: italic }
+.case h3 { margin: .16em 0 .42em }
+.case small { font-weight: 700; letter-spacing: .055em; font-size: .73em }
+.clinic .diagnosis {
+  font-size: 1.13em; line-height: 1.32; color: #1c1836; background: #fff9e9;
+  padding: .84em 1em; border: 4px solid var(--ink); border-radius: 1em 1em 1em 0;
+  box-shadow: 0 5px var(--ink);
+}
+.answers { align-items: stretch; margin-bottom: .65em }
+.answers .chip { flex: 1; min-height: 50px; line-height: 1.15; padding: .75em }
+.bill { justify-content: center; font-size: .85em; color: #c9d8fc; font-style: italic }
+.bill strong { color: #ff94ba; border: .15em solid; padding: .28em .54em; transform: rotate(-3deg) }
+.clinic .action { font-size: clamp(17px, 3.1vmin, 30px); min-height: 46px }
+@media (max-width: 600px) and (orientation: portrait) {
+  .office, .answers { flex-direction: column; text-align: center; gap: .6em }
+  .doctor { width: min(51vw, 22vh) }
+  .bill { flex-direction: column; gap: .6em }
+  .clinic .diagnosis { border-radius: 1em; font-size: 1.05em }
+  .answers .chip { font-size: 1.1em }
+}
+@media (max-height: 580px) and (orientation: landscape) {
+  .doctor { width: min(26vw, 41vh) }
+  .clinic .diagnosis { font-size: 1em; padding: .6em .8em }
+  .clinic .case h3 { font-size: 20px }
+  .clinic .bill { font-size: .76em }
+  .panel.clinic { gap: 8px; padding-block: 10px }
+  .clinic .action { margin-block: 0 .45em }
+}

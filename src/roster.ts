@@ -1,0 +1,167 @@
+export const heroes = [
+  [
+    'Dave',
+    'SOC Analyst',
+    'Caffeine Overdrive',
+    'Blast forward with espresso propulsion.',
+    'I AM THE ESCALATION!',
+    'WHO CLOSED MY TICKET?!',
+    'I CAN HEAR COLORS!',
+    'THAT WAS NOT A FALSE POSITIVE!',
+  ],
+  [
+    'Priya',
+    'Incident Commander',
+    'All Hands on Deck',
+    'Split into three response pods in a fan.',
+    'EVERYBODY GET ON THE BRIDGE!',
+    'THIS IS NOW A SEV ONE!',
+    'WHO IS TAKING NOTES?!',
+    'SEE YOU IN THE RETRO!',
+  ],
+  [
+    'Gary',
+    'System Administrator',
+    'Hard Reboot',
+    'Slam straight down for a seismic reboot.',
+    'I AM ROOT!',
+    'IT WORKED YESTERDAY!',
+    'HAVE YOU TRIED TURNING IT OFF?!',
+    'NOT IN PRODUCTION!',
+  ],
+  [
+    'Luna',
+    'Cloud Security',
+    'Cloud Burst',
+    'Lift nearby objects and drop them. Hard.',
+    'WHO LEFT THIS RUNNING?!',
+    'SCALE THIS!',
+    'THAT’S NOT IN THE BUDGET!',
+    'SOMEONE ELSE’S PROBLEM!',
+  ],
+  [
+    'Frank',
+    'Compliance Officer',
+    'Compliance Bomb',
+    'Shred nearby defenses in a paper explosion.',
+    'THAT’S A FINDING!',
+    'SHOW ME YOUR POLICY!',
+    'PREPARE FOR AN AUDIT!',
+    'WHERE IS THE EVIDENCE?!',
+  ],
+  [
+    'Mel',
+    'Help Desk',
+    'Ticket Reopened',
+    'Bounce on impact. Tap a target to redirect.',
+    'AS PER MY LAST EMAIL!',
+    'IT’S NOT A TOUCHSCREEN!',
+    'YOUR CALL IS VERY IMPORTANT!',
+    'YOU SAID YOU RESTARTED!',
+  ],
+  [
+    'The Intern',
+    'First day • Legendary',
+    'Undocumented Feature',
+    'Deploy a giant duck, vending machine or chair tornado.',
+    'I THINK I FIXED IT!',
+    'WAS THAT IMPORTANT?',
+    'IT WORKED ON MY MACHINE!',
+    'SHOULD I TELL SOMEONE?',
+  ],
+  [
+    'Dr. Quack',
+    'Staff Psychiatrist • Rubber Division',
+    'Breakthrough Session',
+    'Burst through nearby defenses, then dive at the nearest hacker.',
+    'OUR TIME IS UP!',
+    'LET’S UNPACK THAT WALL!',
+    'I ALSO TAKE CASH!',
+    'HOW DOES THAT MAKE ME FEEL?!',
+  ],
+]
+
+// Enemy portraits occupy the original slots starting at 7.
+export const heroSkin = (id: number) => id === 7 ? 14 : id
+
+export const employees = [
+  {
+    bio: 'Dave started on nights. Nobody told him when nights ended. He now identifies the day of the week by the soup in the vending machine.',
+    incident: 'Escalated a suspicious heartbeat. It was his own, but the graph was incredible.',
+    pose: 'Espresso toast',
+    note: 'Dave, put the mug down. I asked for a urine sample.',
+  },
+  {
+    bio: 'Priya can get forty strangers on a call in eleven seconds. At her wedding she assigned the groom a backup and gave both men action items.',
+    incident: 'Declared a missing biscuit a major incident. Recovered six biscuits and a confession.',
+    pose: 'Clipboard salute',
+    note: 'Priya, there are two of us here. We don’t need breakout rooms.',
+  },
+  {
+    bio: 'Gary has outlasted four mergers and the building. He keeps a spare key to the old server room, now a very secure nail salon.',
+    incident: 'Fixed the elevator by turning it off and on. The board would like the middle part left out.',
+    pose: 'Keyboard solo',
+    note: 'Gary, closing your eyes and opening them again is not a fresh start.',
+  },
+  {
+    bio: 'Luna moved everything to the cloud except a shoebox of receipts. That box now costs eight cents a month to look at.',
+    incident: 'Scaled the office birthday cake to meet demand. A forklift is due at three.',
+    pose: 'Zero-gravity float',
+    note: 'Luna, I said put your feet up. The ceiling tiles come out of my deposit.',
+  },
+  {
+    bio: 'Frank reads the terms and conditions. Once, on page 84, he found a phone number. The woman who answered cried with relief.',
+    incident: 'Failed his own surprise inspection for knowing about it in advance.',
+    pose: 'Notarized bow',
+    note: 'Frank, stop initialing the tissues. Those are for feelings.',
+  },
+  {
+    bio: 'Mel can tell from the way you say hello whether the monitor is plugged in. She gives you a minute to discover it yourself.',
+    incident: 'Put the hold music on hold. For twelve glorious minutes the whole floor heard birds.',
+    pose: 'Headset two-step',
+    note: 'Mel, you can tell me anything. Please don’t start with a survey.',
+  },
+  {
+    bio: 'Nobody remembers hiring the Intern. Their badge opens every door except the one marked Interns, which turns out to be a broom closet.',
+    incident: 'Accidentally automated their own exit interview. It keeps asking us why we’re leaving.',
+    pose: 'Accidental wheelie',
+    note: 'You’re doing very well for day one. It’s been day one for six months.',
+  },
+  {
+    bio: 'A bath toy with excellent listening skills, Quack earned his doctorate by sitting through an entire online course while the student was at lunch.',
+    incident: 'Billed both sides of a mirror for group therapy. The reflection has appealed.',
+    pose: 'Synchronized self-applause',
+    note: 'Hello, me. Same chair? Good. I’ll sit on the other side of the clipboard.',
+  },
+]
+
+export const villains = [
+  'Script Kiddy Supreme',
+  'The Phisherman',
+  'The Bot Lord',
+  'Captain Ransom',
+  'The Crypto Bro',
+  'Dark Web Overlord',
+]
+export const snark = [
+  'MOM, I’M WORKING!',
+  'My hoodie makes me invisible!',
+  'I watched a tutorial!',
+  'My chair cost $1,200!',
+  'NOT THE RGB!',
+  'I DEMAND A REFUND!',
+  'That’s not fair! I’m streaming!',
+  'Wait... is that an auditor?',
+  'You’ll never find my secret basement!',
+]
+export const notices = [
+  'Unexpected productivity detected.',
+  'Your chair has stopped responding.',
+  'Critical update: More coffee required.',
+  'Successfully failed to fail.',
+  'An unknown error has become a known problem.',
+  'Your subscription to patience has expired.',
+  'Incident assigned to: Literally anyone else.',
+  'Please wait while we blame the network.',
+]
+export const pick = <T>(a: T[]) => a[Math.floor(Math.random() * a.length)]

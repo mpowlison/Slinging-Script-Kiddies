@@ -1,0 +1,43 @@
+body .panel {
+  font-size: calc(clamp(15px, 2.05vmin, 22px) * var(--text-scale, 1));
+}
+body #hint {
+  font-size: calc(clamp(16px, 2.7vmin, 28px) * var(--text-scale, 1));
+}
+body.colorblind {
+  --lime: #ffb347;
+  --aqua: #79d9ff;
+  --gold: #ffe66b;
+}
+.colorblind .settings input {
+  accent-color: var(--aqua);
+}
+.colorblind :is(.selected, .node.current) {
+  outline: 3px dashed var(--gold);
+  outline-offset: 3px;
+}
+.preferences {
+  width: 100%;
+  display: grid;
+  gap: 0.7em;
+  justify-items: center;
+}
+.preferences output,
+.preferences kbd {
+  color: var(--aqua);
+  font: 0.88em monospace;
+}
+.bindings {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10em), 1fr));
+  gap: 0.55em;
+}
+.bindings .chip {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  text-transform: capitalize;
+  font-size: 1em;
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,27 @@
+{
+  "name": "slinging-script-kiddies",
+  "version": "2.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build --base ./ && node scripts/offline.mjs",
+    "preview": "vite preview",
+    "test": "tsx tests/simulation.ts",
+    "test:offline": "node tests/offline.mjs",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "dependencies": {
+    "@fontsource/lilita-one": "^5.2.5",
+    "@fontsource/rubik": "^5.2.5",
+    "matter-js": "^0.20.0"
+  },
+  "devDependencies": {
+    "@types/matter-js": "^0.20.2",
+    "playwright": "^1.55.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.5"
+  }
+}

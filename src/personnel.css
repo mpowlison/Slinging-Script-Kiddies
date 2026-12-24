@@ -1,0 +1,166 @@
+.panel.files {
+  width: min(900px, 94vw);
+  gap: 1em;
+  font-size: clamp(15px, 1.9vmin, 20px);
+}
+.files header h2 {
+  font-size: clamp(23px, 4.6vmin, 46px);
+}
+.files .roster {
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 0.55em;
+}
+.files .roster button {
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+}
+.files .roster span {
+  position: absolute;
+  bottom: 0;
+  inset-inline: 0;
+  font: 0.68em var(--display);
+  background: var(--ink);
+  color: var(--gold);
+  border-radius: 1em;
+}
+.files .record,
+.files .strip article {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 1em;
+}
+.files figure {
+  margin: 0;
+  width: min(36%, 25vmin);
+  flex: none;
+  text-align: center;
+  color: var(--gold);
+}
+.files figcaption {
+  font: 0.94em var(--display);
+}
+.files .record h4 {
+  margin-top: 0.65em;
+  color: var(--lime);
+}
+.files q {
+  display: block;
+  margin-top: 0.5em;
+  font-family: var(--display);
+}
+.files .wardrobe,
+.files .strip,
+.files dl {
+  display: grid;
+  gap: 0.7em;
+  width: 100%;
+}
+.files .wardrobe {
+  grid-template-columns: repeat(4, 1fr);
+}
+.files .wardrobe button {
+  padding: 0.65em 0.3em;
+  font-size: 0.95em;
+  display: block;
+  line-height: 1.2;
+}
+.files .wardrobe small {
+  display: block;
+  margin-top: 0.3em;
+}
+.files .wardrobe [aria-pressed='true'] {
+  outline: 3px solid var(--gold);
+}
+.files .wardrobe :disabled {
+  cursor: not-allowed;
+  filter: grayscale(1);
+}
+.files .memo,
+.files details,
+.files .strip article,
+.files dl div {
+  width: 100%;
+  background: #100f36a8;
+  border-radius: 0.9em;
+  padding: 1em;
+  text-align: left;
+}
+.files .memo,
+.files .strip article {
+  background: #fff7da;
+  color: var(--ink);
+  box-shadow: 0 5px var(--ink);
+}
+.files .memo p,
+.files .strip p {
+  color: inherit;
+}
+.files .memo h4,
+.files .strip h4 {
+  color: #942454;
+}
+.files p + p,
+.files details p {
+  margin-block: 0.5em;
+}
+.files summary {
+  cursor: pointer;
+  color: var(--gold);
+  line-height: 1.4;
+}
+.files summary:focus-visible {
+  outline: 2px solid var(--aqua);
+}
+.files .strip {
+  grid-template-columns: repeat(2, 1fr);
+}
+.files .strip article:nth-child(2),
+.files .strip article:nth-child(3) {
+  background: #c6f8ff;
+}
+.files .strip .portrait {
+  width: 34%;
+  flex: none;
+}
+.files dl {
+  grid-template-columns: repeat(3, 1fr);
+  margin: 0;
+}
+.files dl div {
+  text-align: center;
+  padding: 0.65em;
+  overflow-wrap: anywhere;
+}
+.files dd {
+  margin: 0.25em 0 0;
+  font: 1.4em var(--display);
+  color: var(--lime);
+}
+.files .credits h4 {
+  color: var(--gold);
+}
+@media (max-width: 650px) {
+  .files .roster,
+  .files .wardrobe,
+  .files dl {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .files .roster {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    max-width: 320px;
+  }
+  .files .strip {
+    grid-template-columns: 1fr;
+  }
+  .files figure {
+    width: 31%;
+  }
+  .files .record {
+    gap: 0.6em;
+  }
+  .files .record h3 {
+    font-size: 1.6em;
+  }
+}
